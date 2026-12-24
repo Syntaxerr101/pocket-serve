@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/app-icon.png" alt="Pocket serve icon" width="128">
+  <img src="app-icon.png" alt="Pocket serve icon" width="128">
 </p>
 
 <h1 align="center">Pocket serve</h1>
