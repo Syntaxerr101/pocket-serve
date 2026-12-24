@@ -4,7 +4,7 @@
 
 <h1 align="center">Pocket serve</h1>
 
-<p align="center">Native Android client for <code>opencode serve</code>.</p>
+<p align="center">Non official Native Android client for <code>opencode serve</code>.</p>
 
 Pocket serve connects directly to your own opencode server over HTTP, so you can manage sessions and projects, chat with agents, inspect tools, configure MCP servers, and edit permissions from a phone or tablet.
 
