@@ -22,7 +22,7 @@ Pocket serve connects directly to your own opencode server over HTTP, so you can
 | --- | --- |
 | ![Main activity](screenshots/main-activity.png) | ![Multiple tabs](screenshots/multi-tabs1.png) |
 
-| Split view |
+| Multiple tabs split view |
 | --- |
 | ![Multiple tabs split view](screenshots/multi-tabs2.png) |
 
