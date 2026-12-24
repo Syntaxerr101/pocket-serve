@@ -18,7 +18,7 @@ Pocket serve connects directly to your own opencode server over HTTP, so you can
 
 ## Screenshots
 
-| Main activity | Multiple tabs | Multiple tabs split view |
+| Main activity | Multiple tabs split view | Multiple tabs split view |
 | :---: | :---: | :---: |
 | <img src="screenshots/main-activity.png" width="300"> | <img src="screenshots/multi-tabs1.png" width="300"> | <img src="screenshots/multi-tabs2.png" width="300"> |
 
