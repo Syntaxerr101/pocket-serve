@@ -14,19 +14,19 @@ Pocket serve connects directly to your own opencode server over HTTP, so you can
 
 | Main activity | Multiple tabs |
 | --- | --- |
-| ![Main activity](docs/screenshots/main-activity.png) | ![Multiple tabs](docs/screenshots/multi-tabs1.png) |
+| ![Main activity](screenshots/main-activity.png) | ![Multiple tabs](screenshots/multi-tabs1.png) |
 
 | Split view |
 | --- |
-| ![Multiple tabs split view](docs/screenshots/multi-tabs2.png) |
+| ![Multiple tabs split view](screenshots/multi-tabs2.png) |
 
 | Chat and tools | Settings |
 | --- | --- |
-| ![Chat and tools](docs/screenshots/chat.png) | ![Settings](docs/screenshots/settings.png) |
+| ![Chat and tools](screenshots/chat.png) | ![Settings](screenshots/settings.png) |
 
 | Floating chat |
 | --- |
-| ![Floating chat](docs/screenshots/floating-chat.png) |
+| ![Floating chat](screenshots/floating-chat.png) |
 
 ## Run `opencode serve`
 
