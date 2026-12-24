@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="app-icon.png" alt="Pocket serve icon" width="128">
+  <img src="docs/app-icon.png" alt="Pocket serve icon" width="128">
 </p>
 
 <h1 align="center">Pocket serve</h1>
@@ -12,19 +12,21 @@ Pocket serve connects directly to your own opencode server over HTTP, so you can
 
 ## Screenshots
 
-<!-- Save screenshots in docs/screenshots/ using these file names. -->
-
 | Main activity | Multiple tabs |
 | --- | --- |
-| ![Main activity](screenshots/main-activity.png) | ![Multiple tabs and split view](screenshots/multi-tabs.png) |
+| ![Main activity](docs/screenshots/main-activity.png) | ![Multiple tabs](docs/screenshots/multi-tabs1.png) |
+
+| Split view |
+| --- |
+| ![Multiple tabs split view](docs/screenshots/multi-tabs2.png) |
 
 | Chat and tools | Settings |
 | --- | --- |
-| ![Chat and tools](screenshots/chat.png) | ![Settings](screenshots/settings.png) |
+| ![Chat and tools](docs/screenshots/chat.png) | ![Settings](docs/screenshots/settings.png) |
 
-| Permissions and rules | Floating chat |
-| --- | --- |
-| ![Permissions and rules](screenshots/permissions.png) | ![Floating chat](screenshots/floating-chat.png) |
+| Floating chat |
+| --- |
+| ![Floating chat](docs/screenshots/floating-chat.png) |
 
 ## Run `opencode serve`
 
